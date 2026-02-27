@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Heart Animation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle, #020617, #000);
+            overflow: hidden;
+        }
+
+        #heart {
+            width: 150px;
+            height: 150px;
+            animation: pulse 1.2s ease-in-out infinite;
+            filter: drop-shadow(0 0 12px #ff2d95)
+            drop-shadow(0 0 25px #ff2d95);
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.25);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SVG HEART -->
+    <svg id="heart" viewBox="0 0 32 29.6">
+        <defs>
+            <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ff5fa2" />
+                <stop offset="100%" stop-color="#ff1e56" />
+            </linearGradient>
+        </defs>
+
+        <path
+            fill="url(#heartGradient)"
+            d="M23.6,0
+            c-3.4,0-6.4,2.1-7.6,5.1
+            C14.8,2.1,11.8,0,8.4,0
+            C3.8,0,0,3.8,0,8.4
+            c0,9.4,16,21.2,16,21.2
+            s16-11.8,16-21.2
+            C32,3.8,28.2,0,23.6,0z" />
+    </svg>
+
+</body>
+</html>
